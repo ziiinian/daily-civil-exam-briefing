@@ -1,0 +1,22 @@
+# macOS metadata
+.DS_Store
+
+# local env
+.env
+
+# runtime logs
+logs/
+
+# temp files
+*.tmp
+*.swp
+
+# python cache
+__pycache__/
+*.pyc
+
+# local packaged artifacts if regenerated
+*.skill
+
+# private local archival material, not for public git
+private-archive/
